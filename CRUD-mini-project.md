@@ -1,6 +1,6 @@
 Welcome to the CRUD mini-project wiki!
 
-* 역할
+* 역할 및 함수의 기능
 
 int selectMenu();
 
