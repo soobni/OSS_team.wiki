@@ -1,6 +1,6 @@
 Welcome to the CRUD mini-project wiki!
 
-*역할
+* 역할
 
 int selectMenu();
 
