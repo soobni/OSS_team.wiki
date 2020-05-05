@@ -34,18 +34,18 @@ void PersonalColor(Product *p); //자신의 퍼스널 컬러에 맞는 화장품
 
 typedef struct {
 
-    //char name[100]; //화장품 이름
+    char name[100]; //화장품 이름
 
-    //int weight; //화장품 무게
+    int weight; //화장품 무게
 
-    //int price; //화장품 가격
+    int price; //화장품 가격
 
-    //int star; //화장품 별점
+    int star; //화장품 별점
 
-    //int color; //화장품 색깔
+    int color; //화장품 색깔
 
-    //int pcolor; //퍼스널컬러  
+    int pcolor; //퍼스널컬러  
 
-    //int event; //이벤트중인 화장품'  
+    int event; //이벤트중인 화장품'  
 } Product;
 
