@@ -4,7 +4,7 @@ Welcome to the CRUD mini-project wiki!
 
 int createProduct(Product *p,int ccount,Product *k); //제품을 추가하는 함수 (수빈)
 
-void readProduct(Product p); //하나의 제품을 출력하는 함수 (민주)
+void readProduct(Product p , Product *k); //하나의 제품을 출력하는 함수 (민주)
 
 int deleteProduct(Product *p); //제품을 삭제하는 함수 (민주)
 
